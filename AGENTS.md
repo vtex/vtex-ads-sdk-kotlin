@@ -662,3 +662,33 @@ MIT License - See LICENSE file for details
 - Order builder with fluent API
 - SHA-256 hashing utilities for sensitive data
 - Complete test coverage (63 tests)
+
+## Coding Rules
+
+* Always aim for the **smallest possible working diff**.
+* Prefer **modifying existing code** over creating new files.
+* **Do not introduce new modules, layers, or abstractions** unless explicitly required.
+* **Follow existing project conventions** — do not invent new patterns.
+* **Refactoring is not allowed** unless explicitly requested.
+* When uncertain, **apply a local fix instead of redesigning**.
+* Always prioritize **simplicity over cleverness**.
+* Continuously ask yourself: **is this code truly necessary, or is there a simpler way to solve the same problem?**
+
+---
+
+## Minimal Implementation Guidelines
+
+* Solve the task with the **least amount of code change**.
+* **Edit existing files** instead of creating new ones.
+* **Avoid new abstractions** unless strictly necessary to make the solution work.
+* **Do not rename variables, functions, or files** unless required for correctness.
+* **Do not modify unrelated code**.
+* **Reuse existing helpers, services, and patterns** whenever possible.
+* If the task can be solved within **a single file**, do not touch multiple files.
+* Keep changes **scoped, isolated, and easy to review**.
+
+---
+
+## Final Step
+
+* Before finishing, briefly explain **why this is the minimal and safest implementation**.
